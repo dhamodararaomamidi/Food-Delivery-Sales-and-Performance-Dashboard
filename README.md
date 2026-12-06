@@ -46,12 +46,7 @@ The data was cleaned and transformed using **Power Query**, modeled in **Power B
 - Analyzed customer ordering patterns and sales trends.
 - Compared business performance over different time periods.
 - Evaluated food item performance to support data-driven decisions.
-
----
-
-## 📷 Dashboard Preview
-> Add dashboard screenshots here.
-
+
 ---
 
 ### ⭐ If you found this project useful, don't forget to star the repository!
